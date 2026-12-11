@@ -1,0 +1,19 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Data and Databases
+/data/crawled/*
+/data/chroma_store/*
+/vector_db_test/*
+!/vector_db_test/.keep
+/vector_db/
